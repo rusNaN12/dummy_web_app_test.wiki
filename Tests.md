@@ -80,7 +80,7 @@
 | 7   | Check that price name and all data that was providetn on privios steps is correctly reflected | All data providet is correctly reflected                       |
 
 
-### Test name: Check Checkout on process with 1 item 
+### Test name: Check Checkout on process with 0 item 
 | NR. | Step                                                             | Expected result                                                | 
 | --- | ---------------------------------------------------------------- | -------------------------------------------------------------- |
 | 1   | Login with normal user                                           | User is logged in successfully and redirected to invetory page |
